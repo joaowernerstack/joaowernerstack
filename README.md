@@ -1,16 +1,29 @@
-## Hi there 👋
+# João Werner
 
-<!--
-**joaowernerstack/joaowernerstack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### `Desenvolvedor em formação | C# | Front-end | Tecnologia`
 
-Here are some ideas to get you started:
+<img src="https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen?style=for-the-badge" /> <img src="https://img.shields.io/badge/Location-Brazil-blue?style=for-the-badge" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## ⚡ Sobre mim
+
+```csharp
+public class Developer
+{
+    public string Name = "João Werner";
+    public string Role = "Developer in Progress";
+
+    public string[] Technologies =
+    {
+        "C#", "HTML", "CSS",
+        "JavaScript", "Claude AI"
+    };
+
+    public string Goal =
+        "Transformar ideias em projetos reais.";
+}
+```
+
+Sou apaixonado por tecnologia, programação e inovação. Estou construindo minha jornada no desenvolvimento de software, explorando novas ferramentas e transformando conhecimento em projetos.
+
