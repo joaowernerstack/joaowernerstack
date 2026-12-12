@@ -1,7 +1,5 @@
 # João Werner
 
-### `Desenvolvedor em formação | C# | Front-end | Tecnologia`
-
 <img src="https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen?style=for-the-badge" /> <img src="https://img.shields.io/badge/Location-Brazil-blue?style=for-the-badge" />
 
 ---
@@ -26,4 +24,23 @@ public class Developer
 ```
 
 Sou apaixonado por tecnologia, programação e inovação. Estou construindo minha jornada no desenvolvimento de software, explorando novas ferramentas e transformando conhecimento em projetos.
+
+## 📊 Estatísticas do GitHub
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=joaowernerstack&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaowernerstack&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+## 🔥 Sequência de contribuições
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=joaowernerstack&theme=tokyonight&hide_border=true" />
+
+</div>
+
 
